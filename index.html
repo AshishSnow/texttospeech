@@ -1,43 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="./App.js" defer></script>
-    <link rel="stylesheet" href="style.css">
-    <title>Text To Speech</title>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="./App.js" defer></script>
+  <link rel="stylesheet" href="./Style.css" />
+  <title>Backlink Outreach Assistant</title>
 </head>
 <body>
+  <nav>
+    <label>Backlink Outreach Assistant</label>
+    <a href="#">Planner</a>
+  </nav>
 
-    <nav>
-        <label >Random Quote</label>
-       
-        <a href="https://ashishkumargupta.sycobrain.com/">Home</a>
-       
-               </nav>
+  <main class="app-shell">
+    <section class="panel">
+      <h1>Generate Natural Backlink Outreach Drafts</h1>
+      <p class="help-text">
+        Add your campaign prompt and niche. The app suggests high-authority prospects with lower spam scores
+        and creates original, humanized outreach drafts you can review before sending.
+      </p>
 
-    <div class="textContainer">
+      <form id="generator-form" class="generator-form">
+        <label for="prompt">Campaign prompt</label>
+        <textarea id="prompt" placeholder="Example: Promote my AI grammar guide for ecommerce product pages with value-first outreach" required></textarea>
 
-<div class="textBox">
+        <div class="field-row">
+          <div>
+            <label for="niche">Niche</label>
+            <input id="niche" type="text" placeholder="eCommerce SEO" required />
+          </div>
+          <div>
+            <label for="tone">Tone</label>
+            <select id="tone">
+              <option>Professional</option>
+              <option>Friendly</option>
+              <option>Data-driven</option>
+            </select>
+          </div>
+          <div>
+            <label for="count">Prospects</label>
+            <input id="count" type="number" min="1" max="8" value="4" />
+          </div>
+        </div>
 
-    <div class="textInput">
+        <button type="submit">Generate Backlink Plan</button>
+      </form>
+    </section>
 
-        <h1>Enter Text</h1>
-
-  <textarea ></textarea>
-
-        
-    </div>
-
-
-    <div class="textBtn">
-
-        <button>Convert To Speech</button> 
-    </div>
-</div>
-
-    </div>
-    
+    <section class="panel">
+      <h2>Generated Outreach Plan</h2>
+      <p class="disclaimer">Tip: personalize each draft with a real editor name and article reference before outreach.</p>
+      <div id="results" class="results"></div>
+    </section>
+  </main>
 </body>
 </html>
